@@ -44,7 +44,7 @@ export function Team() {
   return (
     <section
       id="team"
-      className="noise border-t border-border px-4 py-16 lg:py-[120px] sm:px-6 lg:px-8"
+      className="noise border-t border-white/10 px-4 py-16 lg:py-[120px] sm:px-6 lg:px-8"
     >
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
@@ -64,7 +64,7 @@ export function Team() {
 
           <Parallax speed={0.25} className="relative">
             <div
-              className="pointer-events-none absolute -right-8 top-1/2 h-64 w-64 -translate-y-1/2 rounded-full bg-primary/10 blur-[80px]"
+              className="pointer-events-none absolute -right-8 top-1/2 h-64 w-64 -translate-y-1/2 rounded-full bg-cyan-500/[0.12] blur-[80px]"
               aria-hidden
             />
             <div className="relative grid gap-4 sm:grid-cols-3">
@@ -75,9 +75,9 @@ export function Team() {
                   whileInView={fadeUp.whileInView}
                   viewport={viewport}
                   transition={{ ...transition, delay: i * stagger }}
-                  className="card-surface p-6 text-center lg:text-left"
+                  className="card-surface p-6 text-center border-white/10 lg:text-left"
                 >
-                  <div className="text-4xl font-bold tracking-[-0.03em] text-primary lg:text-5xl">
+                  <div className="text-4xl font-bold tracking-[-0.03em] text-cyan-400 lg:text-5xl">
                     {stat.count}
                   </div>
                   <p className="mt-2 text-sm text-muted">{stat.label}</p>

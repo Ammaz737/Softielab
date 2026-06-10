@@ -73,7 +73,7 @@ function CircularProcess() {
             cy={CENTER}
             r={RADIUS}
             fill="none"
-            stroke="rgba(15,23,42,0.08)"
+            stroke="rgba(255,255,255,0.08)"
             strokeWidth="2"
             strokeDasharray="5 7"
           />
@@ -82,7 +82,7 @@ function CircularProcess() {
             cy={CENTER}
             r={RADIUS}
             fill="none"
-            stroke="rgba(0,229,255,0.25)"
+            stroke="rgba(0,212,255,0.3)"
             strokeWidth="10"
             strokeLinecap="round"
             strokeDasharray={CIRCUMFERENCE}
@@ -96,7 +96,7 @@ function CircularProcess() {
             cy={CENTER}
             r={RADIUS}
             fill="none"
-            stroke="#0066FF"
+            stroke="#2563EB"
             strokeWidth="2.5"
             strokeLinecap="round"
             strokeDasharray={CIRCUMFERENCE}
@@ -107,7 +107,7 @@ function CircularProcess() {
           />
         </svg>
 
-        <div className="absolute inset-[14%] z-10 flex items-center justify-center overflow-hidden rounded-full border border-border bg-surface/95 shadow-sm backdrop-blur-md">
+        <div className="absolute inset-[14%] z-10 flex items-center justify-center overflow-hidden rounded-full border border-white/10 bg-slate-900/60 shadow-lg shadow-blue-500/10 backdrop-blur-xl">
           <AnimatePresence mode="wait">
             {descVisible && (
               <motion.div
@@ -118,10 +118,10 @@ function CircularProcess() {
                 transition={{ duration: 0.45, ease: EASE }}
                 className="flex h-full w-[88%] max-w-[300px] flex-col items-center justify-center px-4 py-5 text-center"
               >
-                <div className="mx-auto mb-2 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-primary/25 bg-primary/10">
-                  <CurrentIcon className="h-5 w-5 text-primary" strokeWidth={1.75} />
+                <div className="mx-auto mb-2 flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-cyan-500/30 bg-cyan-500/10">
+                  <CurrentIcon className="h-5 w-5 text-cyan-400" strokeWidth={1.75} />
                 </div>
-                <p className="font-mono-label mb-1 shrink-0 text-[10px] font-semibold uppercase tracking-widest text-primary">
+                <p className="font-mono-label mb-1 shrink-0 text-[10px] font-semibold uppercase tracking-widest text-cyan-400">
                   Step {current.number}
                 </p>
                 <h3 className="shrink-0 text-base font-bold tracking-[-0.02em] sm:text-lg">
@@ -157,21 +157,21 @@ function CircularProcess() {
                 animate={{
                   scale: isActive ? 1.12 : isPast ? 1 : 0.92,
                   borderColor: isActive
-                    ? "rgba(0,102,255,1)"
+                    ? "rgba(0,212,255,1)"
                     : isPast
-                      ? "rgba(0,102,255,0.5)"
-                      : "rgba(15,23,42,0.1)",
+                      ? "rgba(0,212,255,0.5)"
+                      : "rgba(255,255,255,0.1)",
                   boxShadow: isActive
-                    ? "0 0 24px rgba(0,102,255,0.35)"
+                    ? "0 0 24px rgba(0,212,255,0.35)"
                     : "none",
                 }}
                 transition={{ duration: 0.35, ease: EASE }}
                 className={cn(
-                  "flex h-12 w-12 items-center justify-center rounded-full border-2 bg-surface font-mono-label text-sm font-semibold sm:h-14 sm:w-14 sm:text-base",
+                  "flex h-12 w-12 items-center justify-center rounded-full border-2 bg-slate-900 font-mono-label text-sm font-semibold sm:h-14 sm:w-14 sm:text-base",
                   isActive
-                    ? "text-primary"
+                    ? "text-cyan-400"
                     : isPast
-                      ? "text-primary/80"
+                      ? "text-cyan-400/60"
                       : "text-muted"
                 )}
               >
@@ -190,7 +190,7 @@ function CircularProcess() {
             onClick={() => jumpToStep(i)}
             className={cn(
               "h-1.5 rounded-full transition-all duration-300",
-              i === activeStep && descVisible ? "w-7 bg-primary" : "w-1.5 bg-border"
+              i === activeStep && descVisible ? "w-7 bg-cyan-400" : "w-1.5 bg-white/20"
             )}
             aria-label={`Go to step ${i + 1}`}
           />
@@ -206,9 +206,9 @@ function MobileProcess() {
 
   return (
     <div className="relative pl-12">
-      <div className="absolute bottom-2 left-[22px] top-2 w-0.5 overflow-hidden rounded-full bg-border">
+      <div className="absolute bottom-2 left-[22px] top-2 w-0.5 overflow-hidden rounded-full bg-white/10">
         <motion.div
-          className="w-full origin-top bg-primary"
+          className="w-full origin-top bg-cyan-400"
           initial={false}
           animate={{ scaleY: threadProgress }}
           transition={THREAD_TRANSITION}
@@ -231,12 +231,12 @@ function MobileProcess() {
             >
               <div
                 className={cn(
-                  "absolute -left-[3.25rem] flex h-11 w-11 items-center justify-center rounded-full border-2 bg-surface font-mono-label text-sm font-semibold transition-all duration-300",
+                  "absolute -left-[3.25rem] flex h-11 w-11 items-center justify-center rounded-full border-2 bg-slate-900 font-mono-label text-sm font-semibold transition-all duration-300",
                   isActive
-                    ? "border-primary text-primary shadow-[0_0_20px_rgba(0,102,255,0.25)]"
+                    ? "border-cyan-400 text-cyan-400 shadow-[0_0_20px_rgba(0,212,255,0.25)]"
                     : isPast
-                      ? "border-primary/50 text-primary/80"
-                      : "border-border text-muted"
+                      ? "border-cyan-400/50 text-cyan-400/70"
+                      : "border-white/10 text-muted"
                 )}
               >
                 {step.number}
@@ -244,15 +244,15 @@ function MobileProcess() {
 
               <div
                 className={cn(
-                  "card-surface rounded-2xl border p-4 transition-all duration-300",
+                  "card-surface rounded-xl border p-4 transition-all duration-300",
                   isActive
-                    ? "border-primary/40 shadow-[0_8px_28px_rgba(0,102,255,0.12)]"
-                    : "border-border opacity-50"
+                    ? "border-cyan-500/40 shadow-[0_8px_28px_rgba(0,212,255,0.12)]"
+                    : "border-white/10 opacity-50"
                 )}
               >
                 <div className="flex items-center gap-3">
-                  <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary/10">
-                    <Icon className="h-4 w-4 text-primary" />
+                  <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-cyan-500/10">
+                    <Icon className="h-4 w-4 text-cyan-400" />
                   </div>
                   <h3 className="text-base font-bold">{step.title}</h3>
                 </div>
@@ -280,9 +280,9 @@ function MobileProcess() {
 
 export function HowWeWork() {
   return (
-    <section className="noise relative border-t border-border px-4 pt-10 pb-14 sm:px-6 lg:px-8 lg:pt-14 lg:pb-20">
+    <section className="noise relative border-t border-white/10 px-4 pt-10 pb-14 sm:px-6 lg:px-8 lg:pt-14 lg:pb-20">
       <div
-        className="pointer-events-none absolute left-1/2 top-0 h-[360px] w-[500px] -translate-x-1/2 rounded-full bg-primary/[0.04] blur-[100px]"
+        className="pointer-events-none absolute left-1/2 top-0 h-[360px] w-[500px] -translate-x-1/2 rounded-full bg-cyan-500/[0.08] blur-[100px]"
         aria-hidden
       />
 

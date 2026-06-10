@@ -94,9 +94,9 @@ export function Services() {
               viewport={viewport}
               transition={{ ...transition, delay: i * stagger }}
               whileHover={canHover ? { y: -4 } : undefined}
-              className="group min-w-0 overflow-hidden rounded-2xl border border-border bg-surface shadow-sm transition-colors duration-300 hover:border-primary/40 hover:shadow-md"
+              className="group min-w-0 overflow-hidden rounded-xl border border-white/10 bg-gradient-to-br from-blue-950/40 via-slate-900/40 to-slate-950/40 shadow-lg transition-all duration-300 hover:border-cyan-500/40 hover:shadow-xl hover:shadow-cyan-500/10"
             >
-              <div className="flex h-[160px] items-center justify-center overflow-hidden border-b border-border bg-blue-50/80 px-2 sm:h-[180px] sm:px-3 lg:h-[200px]">
+          <div className="flex h-[160px] items-center justify-center overflow-hidden border-b border-white/10 bg-gradient-to-br from-blue-900/20 via-blue-950/10 to-cyan-900/20 px-2 sm:h-[180px] sm:px-3 lg:h-[200px]">
                 <MockupMotion>{service.mockup}</MockupMotion>
               </div>
 

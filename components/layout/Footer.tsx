@@ -30,7 +30,7 @@ const socials = [
 
 export function Footer() {
   return (
-    <footer className="border-t border-border ">
+    <footer className="border-t border-white/10">
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
           <div className="sm:col-span-2 lg:col-span-1">
@@ -86,7 +86,7 @@ export function Footer() {
                   key={social.label}
                   href={social.href}
                   aria-label={social.label}
-                  className="flex h-9 w-9 items-center justify-center rounded-full border border-border text-muted transition-colors hover:border-primary/40 hover:text-primary hover:bg-blue-50"
+                  className="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 text-text-muted transition-all hover:border-cyan-500/40 hover:text-cyan-400 hover:bg-cyan-500/5"
                 >
                   <social.icon />
                 </a>
@@ -95,7 +95,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 sm:flex-row">
+        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 sm:flex-row">
           <p className="text-sm text-muted">
             © {new Date().getFullYear()} SoftiLab. All rights reserved.
           </p>

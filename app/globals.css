@@ -1,41 +1,30 @@
 @import "tailwindcss";
 
 :root {
-  --primary: #0066ff;
-  --accent: #00d4ff;
-  --background: #f8faff;
-  --surface: #ffffff;
-  --border: rgba(15, 23, 42, 0.08);
-  --text-primary: #0f172a;
-  --text-muted: #64748b;
-  --text-quote: #475569;
-  --radius-card: 16px;
+  --primary: #2563EB;
+  --accent: #00D4FF;
+  --background: #0A0F1E;
+  --surface: #0F1629;
+  --surface-light: #151B2F;
+  --border: rgba(255, 255, 255, 0.08);
+  --text-primary: #F8FAFC;
+  --text-muted: #94A3B8;
+  --text-quote: #CBD5E1;
+  --radius-card: 12px;
   --font-sans: var(--font-inter);
   --font-mono: var(--font-jetbrains-mono);
 
   /* Meet the Team — theme tokens */
-  --color-background-primary: #f8faff;
-  --color-background-secondary: #eef2f8;
-  --color-text-primary: #0f172a;
-  --color-text-secondary: #64748b;
-  --color-avatar-border: #ffffff;
-  --color-tooltip-bg: #1e1d36;
-  --color-tooltip-text: #ffffff;
-  --color-tooltip-text-muted: rgba(255, 255, 255, 0.65);
-  --color-badge-bg: #eef2f8;
-  --color-badge-text: #0f172a;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --color-background-primary: #0f1117;
-    --color-background-secondary: #1a1d27;
-    --color-text-primary: #f1f5f9;
-    --color-text-secondary: #94a3b8;
-    --color-avatar-border: #1e293b;
-    --color-badge-bg: #1a1d27;
-    --color-badge-text: #f1f5f9;
-  }
+  --color-background-primary: #0A0F1E;
+  --color-background-secondary: #0F1629;
+  --color-text-primary: #F8FAFC;
+  --color-text-secondary: #94A3B8;
+  --color-avatar-border: #151B2F;
+  --color-tooltip-bg: #151B2F;
+  --color-tooltip-text: #F8FAFC;
+  --color-tooltip-text-muted: rgba(248, 250, 252, 0.65);
+  --color-badge-bg: #0F1629;
+  --color-badge-text: #F8FAFC;
 }
 
 @theme inline {
@@ -57,7 +46,7 @@ html {
 }
 
 body {
-  background: var(--background);
+  background: linear-gradient(135deg, #0A0F1E 0%, #0D1220 50%, #0A0F1E 100%);
   color: var(--text-primary);
   font-family: var(--font-inter), system-ui, sans-serif;
   line-height: 1.7;
@@ -93,13 +82,13 @@ body {
 /* Hero grid */
 .hero-grid {
   background-image:
-    linear-gradient(rgba(0, 102, 255, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 102, 255, 0.06) 1px, transparent 1px);
+    linear-gradient(rgba(37, 99, 235, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 99, 235, 0.08) 1px, transparent 1px);
   background-size: 64px 64px;
 }
 
 .gradient-text {
-  background: linear-gradient(135deg, #0066ff 0%, #00d4ff 100%);
+  background: linear-gradient(135deg, #2563EB 0%, #00D4FF 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -110,27 +99,27 @@ body {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-card);
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  box-shadow: 0 0 40px rgba(0, 212, 255, 0.08);
   transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .card-surface:hover {
-  border-color: rgba(0, 102, 255, 0.25);
-  box-shadow: 0 4px 16px rgba(0, 102, 255, 0.08);
+  border-color: rgba(37, 99, 235, 0.4);
+  box-shadow: 0 0 40px rgba(0, 212, 255, 0.15);
 }
 
 /* Service cards — elevated, lifts on hover */
 .service-card {
   background: linear-gradient(
     160deg,
-    #ffffff 0%,
-    #f0f7ff 100%
+    rgba(15, 22, 41, 0.8) 0%,
+    rgba(21, 27, 47, 0.6) 100%
   );
-  border: 1px solid rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.2);
   border-radius: var(--radius-card);
   box-shadow:
-    0 4px 24px rgba(15, 23, 42, 0.06),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    0 0 40px rgba(0, 212, 255, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
   transition:
     border-color 0.25s ease,
     transform 0.25s ease,
@@ -138,12 +127,12 @@ body {
 }
 
 .service-card:hover {
-  border-color: rgba(0, 102, 255, 0.35);
+  border-color: rgba(0, 212, 255, 0.4);
   transform: translateY(-4px);
   box-shadow:
-    0 12px 40px rgba(15, 23, 42, 0.08),
-    0 0 0 1px rgba(0, 102, 255, 0.1),
-    0 8px 32px rgba(0, 102, 255, 0.1);
+    0 0 40px rgba(0, 212, 255, 0.2),
+    0 0 0 1px rgba(37, 99, 235, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
 }
 
 .service-card .service-card-accent {

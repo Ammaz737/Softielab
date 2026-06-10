@@ -29,7 +29,7 @@ export function Portfolio() {
   const { fadeUp, transition, stagger, viewport } = useMotionConfig();
 
   return (
-    <section id="work" className="noise px-4 py-16 lg:py-[120px] sm:px-6 lg:px-8">
+    <section id="work" className="noise px-4 py-16 lg:py-[120px] sm:px-6 lg:px-8 border-t border-white/10">
       <div className="mx-auto max-w-7xl">
         <SectionHeader eyebrow="Portfolio" title="Work That Speaks For Itself" />
 
@@ -42,7 +42,7 @@ export function Portfolio() {
               whileInView={fadeUp.whileInView}
               viewport={viewport}
               transition={{ ...transition, delay: i * stagger }}
-              className="group relative block aspect-video overflow-hidden rounded-2xl border border-border shadow-sm"
+              className="group relative block aspect-video overflow-hidden rounded-xl border border-white/10 shadow-lg transition-all hover:border-cyan-500/40 hover:shadow-xl hover:shadow-cyan-500/10"
             >
               <Image
                 src={project.image}
@@ -51,7 +51,7 @@ export function Portfolio() {
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="object-cover transition-transform duration-500 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-black/35 transition-colors duration-300 group-hover:bg-black/50" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-black/20 transition-all duration-300 group-hover:from-black/70 group-hover:to-black/30" />
 
               <div className="absolute inset-0 flex flex-col justify-between p-5 sm:p-6">
                 <Badge className="w-fit border-white/20 bg-black/30 text-white backdrop-blur-sm">
@@ -79,7 +79,7 @@ export function Portfolio() {
         >
           <a
             href="#contact"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-cyan-400 hover:text-cyan-300 transition-colors"
           >
             View All Projects <ArrowRight className="h-4 w-4" />
           </a>

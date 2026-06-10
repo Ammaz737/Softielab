@@ -71,7 +71,7 @@ export function Hero() {
     >
       <ParallaxScroll
         factor={0.06}
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_-10%,rgba(0,102,255,0.12),transparent_60%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_-10%,rgba(37,99,235,0.15),transparent_60%)]"
       />
       <ParallaxScroll
         factor={0.14}
@@ -87,7 +87,7 @@ export function Hero() {
         animate="show"
       >
         <motion.div variants={item}>
-          <span className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/[0.08] px-4 py-1.5 text-sm text-foreground">
+          <span className="inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/[0.12] px-4 py-1.5 text-sm text-accent">
             ✦ Trusted by 50+ businesses
           </span>
         </motion.div>
@@ -95,7 +95,7 @@ export function Hero() {
         <motion.h1
           variants={item}
           style={{ y: headlineY }}
-          className="mt-8 text-[2.5rem] font-extrabold leading-[1.1] tracking-[-0.03em] sm:text-6xl lg:text-[4.5rem]"
+          className="mt-8 text-[2.5rem] font-bold leading-[1.1] tracking-[-0.03em] sm:text-6xl lg:text-[4.5rem]"
         >
           We Build Software
           <br />

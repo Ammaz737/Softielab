@@ -61,7 +61,7 @@ export function Contact() {
     >
       <ParallaxScroll
         factor={0.05}
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_100%,rgba(0,102,255,0.1),transparent_65%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_50%_100%,rgba(0,212,255,0.1),transparent_65%)]"
       />
 
       <div className="relative mx-auto max-w-7xl">
@@ -176,15 +176,15 @@ export function Contact() {
             ].map((item) => (
               <Card key={item.label}>
                 <CardContent className="flex items-center gap-4 p-5">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary/10">
-                    <item.icon className="h-4 w-4 text-primary" />
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-cyan-500/10">
+                    <item.icon className="h-4 w-4 text-cyan-400" />
                   </div>
                   <div>
                     <p className="text-xs text-muted">{item.label}</p>
                     {item.href ? (
                       <a
                         href={item.href}
-                        className="text-sm font-medium text-foreground transition-colors hover:text-primary"
+                        className="text-sm font-medium text-foreground transition-colors hover:text-cyan-400"
                       >
                         {item.value}
                       </a>

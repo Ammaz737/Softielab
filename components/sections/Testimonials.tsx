@@ -54,7 +54,7 @@ function TestimonialCard({
           &ldquo;{testimonial.quote}&rdquo;
         </p>
         <div className="mt-6 flex items-center gap-3">
-          <div className="flex h-9 w-9 items-center justify-center rounded-full bg-primary text-xs font-semibold text-white">
+          <div className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-cyan-500 to-blue-600 text-xs font-semibold text-white">
             {testimonial.initials}
           </div>
           <div>
@@ -73,7 +73,7 @@ export function Testimonials() {
   return (
     <section
       id="testimonials"
-      className="noise border-t border-border px-4 py-16 lg:py-[120px] sm:px-6 lg:px-8"
+      className="noise border-t border-white/10 px-4 py-16 lg:py-[120px] sm:px-6 lg:px-8"
     >
       <div className="mx-auto max-w-7xl">
         <SectionHeader eyebrow="Client Feedback" title="What Our Clients Say" />
